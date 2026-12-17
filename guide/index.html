@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Away Relay guide</title>
+<meta name="description" content="How to set up and use Away Relay: pairing, turning the relay on and off, call forwarding, Google Fi, texting contacts and troubleshooting.">
+<meta name="claude:search" content="User guide for the Away Relay Android app. It explains setup on both phones, QR pairing, the On/Off switch, carrier call forwarding including Google Fi, texting contacts, troubleshooting and limitations. A single long documentation page with section links.">
+<link rel="icon" href="../img/favicon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top band" style="padding-block:12px">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../img/icon.png" alt="" width="32" height="32">Away Relay</a>
+    <nav class="links" aria-label="Site">
+      <a href="../">Home</a>
+      <a href="./" aria-current="page">Guide</a>
+      <a href="../privacy/">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main class="band doc">
+<div class="narrow">
+<h1>Guide</h1>
+<p class="lead">Away Relay is one app with two roles. Install it on both phones.</p>
+
+<ul class="toc">
+  <li><a href="#setup">Setup</a></li>
+  <li><a href="#onoff">On and off</a></li>
+  <li><a href="#pairing">Pairing</a></li>
+  <li><a href="#calls">Calls</a></li>
+  <li><a href="#fi">Google Fi</a></li>
+  <li><a href="#texting">Texting</a></li>
+  <li><a href="#trouble">Troubleshooting</a></li>
+  <li><a href="#limits">Limitations</a></li>
+</ul>
+
+<ul>
+  <li><b>Home phone:</b> the phone that stays behind, plugged in and on Wi-Fi. It relays incoming texts, picture messages and call alerts, sends your replies from its own SIM, and turns on carrier call forwarding.</li>
+  <li><b>Away phone:</b> the phone you carry. It shows texts as notifications with inline reply, keeps your conversations, and lets you start new texts from the home number.</li>
+</ul>
+
+<h2 id="setup">Setup</h2>
+<ol>
+  <li>Install Away Relay on both phones.</li>
+  <li><b>Home phone first:</b> open the app and choose <i>Home phone</i>. Read how Away Relay uses your texts and calls, tap <i>Agree</i>, and work through the setup checklist (permissions, running in the background).</li>
+  <li><b>Home phone:</b> tap <i>Show pairing code</i> and confirm your screen lock.</li>
+  <li><b>Away phone:</b> open the app, choose <i>Away phone</i>, tap <b>Scan QR code</b> and point it at the QR on the home phone. You can also scan the QR with the phone's own Camera app (or Google Lens) and tap the link, or type the backup code printed under the QR. Allow notifications and background running.</li>
+  <li><b>Home phone:</b> check <i>Calls</i>. The carrier (Standard, Verizon or Google Fi) is detected from the SIM, including Verizon-network carriers such as Visible, Total and Straight Talk. Tap a different one if it's wrong. The away phone sends its own number automatically; if its SIM doesn't report it, set it on the away phone under ⋮ → <i>This phone's number</i>.</li>
+  <li>Tap <b>Send test notification</b> on the home phone to check the link.</li>
+</ol>
+<p class="note">Installed the app from a downloaded file? Android may block the SMS permission as a "Restricted setting". Open <i>App info</i>, tap ⋮, choose <i>Allow restricted settings</i>, then grant it again.</p>
+
+<h2 id="onoff">On and off</h2>
+<p>The home phone has a big <b>On/Off</b> switch. The away phone shows the relay's state, with a switch to turn it off while it's on. A newly paired home phone starts <b>Off</b>, so nothing is dialled until you turn it on.</p>
+<ul>
+  <li><b>On</b> turns on both text relaying and call forwarding.</li>
+  <li><b>Off</b> pauses the relay but keeps the phones paired: texts and calls stay on the home phone, nothing is sent to the away phone, and call forwarding is cancelled.</li>
+  <li>Only the home phone can turn the relay <b>on</b>, so relaying always starts with someone holding that phone. Either phone can turn it <b>off</b>. The away phone shows <i>Turning off…</i> until the home phone confirms; if the home phone is offline, the change applies when it reconnects.</li>
+  <li>While the relay is on, the home phone sends an hourly check-in with its battery level. <b>Ping home phone</b> on the away phone asks for one at any time.</li>
+</ul>
+<h3>Turning off needs the home phone unlocked</h3>
+<p>Changing call forwarding uses the phone's dialer, and the dialer can't open over the lock screen. So while calls are forwarded, the home phone refuses to turn the relay off while it's locked, and your away phone gets a "Relay stayed ON" notice. Unlock the home phone, then switch the relay off.</p>
+
+<h2 id="pairing">Pairing and the backup code</h2>
+<ul>
+  <li>Anyone who sees the pairing code can pair a phone and read what is relayed. That's why the home phone shows the QR and backup code only after you confirm its screen lock, and hides it again once the away phone connects or you leave the app.</li>
+  <li>The home phone shows an "Away phone paired" notification the first time a new away phone connects.</li>
+  <li>⋮ → <i>Make a new pairing code</i> on the home phone makes a fresh code and disconnects the old away phone.</li>
+  <li>On the away phone, ⋮ → <i>Pairing</i> lets you scan or type a new code at any time. Your message history is kept.</li>
+</ul>
+
+<h2 id="calls">Calls</h2>
+<p>Calls don't go through the relay. Away Relay turns on your carrier's call forwarding, so your away phone rings directly and usually shows the caller's number. Your carrier's rules and charges for forwarded calls apply.</p>
+<p>Under <i>When a call comes in</i> on the home phone, choose:</p>
+<ul>
+  <li><b>Ring here:</b> the home phone rings first; unanswered calls go to the away phone.</li>
+  <li><b>Decline here:</b> the home phone declines the call at once, so the carrier forwards it straight away. The call stays in the home phone's Recents.</li>
+  <li><b>Always forward:</b> every call goes straight to the away phone.</li>
+</ul>
+<h3>Phones that open the dialer</h3>
+<p>Some phones, such as Pixels, won't let an app dial a forwarding code directly. They open the dialer with the code filled in and wait for you to tap <b>Call</b>. Tap it when the dialer appears.</p>
+
+<h2 id="fi">Google Fi</h2>
+<p>Google Fi doesn't accept forwarding codes, so Away Relay doesn't dial any. Choose <b>Google Fi</b> under <i>Calls</i> on the home phone (it's picked automatically for Fi SIMs), then set up forwarding once in Fi:</p>
+<ol>
+  <li>Open the Google Fi app (or fi.google.com) and find <b>Call forwarding</b> in its phone settings.</li>
+  <li>Add your away phone's number. Fi texts it a code to confirm.</li>
+  <li>Choose <b>Ring all numbers</b>: both phones ring, and the call stays in the home phone's Recents.</li>
+</ol>
+<p>The relay's On/Off switch still turns texts on and off, but it can't change Fi's call forwarding. Change that in the Fi app.</p>
+
+<h2 id="texting">Texting your contacts</h2>
+<ul>
+  <li><b>New text</b> in the conversation list shows a search box and your contacts. Tap anyone, or type a number, to text them from the home number.</li>
+  <li><b>Contact cards:</b> after you allow Contacts access, every contact with a phone number gets a "Text from home number" row in your Contacts app. It can take a minute to appear. Turn it off under ⋮ → <i>Remove from Contacts app</i>.</li>
+  <li><b>Share:</b> share a contact or some text to Away Relay to start a text with it.</li>
+  <li><b>SMS links:</b> Away Relay shows up when Android asks which app should open an SMS link.</li>
+</ul>
+
+<h2 id="trouble">Troubleshooting</h2>
+<ul>
+  <li>Both phones have ⋮ → <b>Connection log</b>. It shows connects, disconnects, what was sent and received, and relay errors. It never records message text or phone numbers. <b>Copy</b> puts it on the clipboard so you can share it.</li>
+  <li>Texts not arriving? Check that RCS (chat features) is off in Google Messages on the home phone, and that the home phone is plugged in and online.</li>
+  <li>The away phone warns "Home phone may be offline" when it hasn't heard a check-in for a while. Tap <b>Ping home phone</b> to check.</li>
+</ul>
+
+<h2 id="limits">Limitations</h2>
+<ul>
+  <li><b>RCS:</b> other apps can't see RCS chats. Turn RCS off on the home phone so texts arrive as SMS or MMS.</li>
+  <li><b>Pictures:</b> incoming picture messages are relayed; large photos are scaled down first. The relay keeps pictures for a few hours only, so if the away phone is offline longer, the picture shows as "couldn't be downloaded". Video, audio and contact cards arrive as a short note. Sending pictures from the away phone isn't supported.</li>
+  <li><b>Group texts</b> (MMS groups) aren't supported.</li>
+  <li><b>Calling back</b> from the home phone's number isn't supported.</li>
+  <li>Replies you send show up in the home phone's own Messages app, because Android records texts that other apps send.</li>
+  <li>The home phone must stay powered on, connected and with signal.</li>
+</ul>
+
+</div>
+</main>
+
+<footer class="band" style="padding-block:24px">
+  <div class="wrap">
+    <span class="sp">© 2026 temasaurus</span>
+    <a href="../">Home</a>
+    <a href="../privacy/">Privacy policy</a>
+  </div>
+</footer>
+</body>
+</html>

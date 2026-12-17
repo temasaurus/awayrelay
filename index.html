@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Away Relay</title>
+<meta name="description" content="Leave your home phone at home and still get its texts and calls on the phone you carry, and reply from the home phone's number. End-to-end encrypted, no account.">
+<meta name="claude:search" content="Home page for the Away Relay Android app, which relays a home phone's texts and call alerts to the phone you carry. It shows the app's features, how the two phones connect, screenshots, and links to the user guide, privacy policy and Google Play. Deep green landing page with phone screenshots.">
+<meta property="og:title" content="Away Relay">
+<meta property="og:description" content="Your home phone's texts and calls, on the phone you carry.">
+<meta property="og:image" content="https://temasaurus.github.io/awayrelay/img/icon.png">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top band" style="padding-block:12px">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/icon.png" alt="" width="32" height="32">Away Relay</a>
+    <nav class="links" aria-label="Site">
+      <a href="./" aria-current="page">Home</a>
+      <a href="guide/">Guide</a>
+      <a href="privacy/">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero band">
+  <div class="wrap">
+    <div>
+      <h1>Your home phone's texts and calls, on the phone you carry.</h1>
+      <p class="lead">Leave a work phone or second phone at home. Away Relay sends its texts and call alerts to the phone in your pocket, and your replies go out from the home number.</p>
+      <div class="cta">
+        <a class="btn play" href="#get" aria-label="Google Play: coming soon">
+          <svg width="22" height="24" viewBox="0 0 22 24" aria-hidden="true"><path d="M1 1l12 11L1 23z" fill="#34a853"/><path d="M1 1l15.5 8.3L13 12z" fill="#4285f4"/><path d="M1 23l12-11 3.5 2.7z" fill="#ea4335"/><path d="M16.5 9.3L21 12l-4.5 2.7L13 12z" fill="#fbbc04"/></svg>
+          <span><small>Coming soon on</small>Google Play</span>
+        </a>
+        <a class="btn ghost" href="guide/">Read the guide</a>
+      </div>
+      <ul class="tags">
+        <li>End-to-end encrypted</li><li>No account</li><li>No ads or tracking</li><li>Android 8 and newer</li>
+      </ul>
+    </div>
+    <div class="phones">
+      <img src="img/shot3.webp" alt="The home phone's screen: relay is on, paired with the away phone" width="540" height="960">
+      <img src="img/shot1.webp" alt="The away phone's Texts screen: relay is on, with a conversation" width="540" height="960">
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2 style="margin-top:0">One app, two phones</h2>
+    <div class="feat">
+      <div><h3>Texts follow you</h3><p>Incoming texts and picture messages arrive on your away phone as notifications, with your conversations kept in one place.</p></div>
+      <div><h3>Reply from the home number</h3><p>Answer from the notification or start a new text from your contacts. The home phone sends it from its own SIM.</p></div>
+      <div><h3>Calls ring where you are</h3><p>Away Relay turns on your carrier's call forwarding, so your away phone rings directly. Verizon, standard GSM carriers and Google Fi are covered.</p></div>
+      <div><h3>On only from home</h3><p>Relaying starts only from the home phone, behind its screen lock. Either phone can turn it off, and the away phone can ping home to check it's alive.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band flow">
+  <div class="wrap">
+    <h2 style="margin-top:0">How the phones stay connected</h2>
+    <p>The phones pair with a QR code. That code creates the encryption key, so only your two phones can read what passes between them.</p>
+    <div class="steps" role="list">
+      <div class="node" role="listitem"><b>Home phone</b><span>Stays home, plugged in. Reads texts and call alerts, sends your replies.</span></div>
+      <div class="arrow" aria-hidden="true">⇄</div>
+      <div class="node mid" role="listitem"><b>Relay server</b><span>Passes messages between the phones. Sees only encrypted data.</span></div>
+      <div class="arrow" aria-hidden="true">⇄</div>
+      <div class="node" role="listitem"><b>Away phone</b><span>The one you carry. Notifications, conversations and replies.</span></div>
+    </div>
+    <p class="meta">Messages are encrypted on the phone with AES-256-GCM. Calls don't pass through the relay: they use your carrier's own forwarding.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2 style="margin-top:0">A look inside</h2>
+    <div class="gallery" tabindex="0" aria-label="Screenshots">
+      <img src="img/shot1.webp" alt="Your home texts, on the phone you carry" width="540" height="960" loading="lazy">
+      <img src="img/shot2.webp" alt="Reply from the notification" width="540" height="960" loading="lazy">
+      <img src="img/shot3.webp" alt="The home phone stays home" width="540" height="960" loading="lazy">
+      <img src="img/shot4.webp" alt="Calls follow you: carrier and ring options" width="540" height="960" loading="lazy">
+      <img src="img/shot5.webp" alt="One app, two phones: choose which phone this is" width="540" height="960" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="band flow" id="get">
+  <div class="wrap">
+    <h2 style="margin-top:0">Get Away Relay</h2>
+    <p>Away Relay is on its way to Google Play. This page will link to it as soon as it's live. You'll install it on both phones: set up the home phone first, then pair the away phone.</p>
+    <p><a href="guide/#setup">Setup steps</a> · <a href="guide/#limits">What to know before you start</a></p>
+  </div>
+</section>
+</main>
+
+<footer class="band" style="padding-block:24px">
+  <div class="wrap">
+    <span class="sp">© 2026 temasaurus</span>
+    <a href="guide/">Guide</a>
+    <a href="privacy/">Privacy policy</a>
+  </div>
+</footer>
+</body>
+</html>
